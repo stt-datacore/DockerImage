@@ -1,4 +1,4 @@
-FROM node:22-alpine
+FROM node:24-alpine
 RUN apk add bash python3 build-base
 RUN mkdir /app
 WORKDIR /app
